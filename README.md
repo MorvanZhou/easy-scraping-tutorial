@@ -57,3 +57,9 @@ If you understand Chinese, you are lucky! I made Chinese video + text tutorials 
          alt="Patreon"
          height=120></a>
 </div>
+
+
+## GitHub Collaboration
+
+This project demonstrates collaborative development using
+Git branches, commits, pull requests, code review, and merging.
